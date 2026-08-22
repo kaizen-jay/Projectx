@@ -1,0 +1,46 @@
+{
+    "LNCFBTC12345": {
+        "roll_no": "123",
+        "first_name": "Zerry",
+        "last_name": "Rizz",
+        "age": 20,
+        "gender": "Male",
+        "father_name": "xyz",
+        "mother_name": "abc",
+        "course": "B.Tech",
+        "city": "Panna"
+    },
+    "LNCFBTC21117": {
+        "roll_no": "100",
+        "first_name": "string",
+        "last_name": "string",
+        "age": 20,
+        "gender": "Male",
+        "father_name": "string",
+        "mother_name": "string",
+        "course": "string",
+        "city": "string"
+    },
+    "LNCFBTC00001": {
+        "roll_no": "001",
+        "name": "Yash",
+        "age": 22,
+        "gender": "Male",
+        "contact_no": 1234567890,
+        "father_name": "xyz",
+        "mother_name": "abc",
+        "course": "B.Tech",
+        "city": "London"
+    },
+    "LNCFBTC21138": {
+        "roll_no": "134",
+        "name": "Brahma",
+        "age": 19,
+        "gender": "Male",
+        "contact_no": 9302524139,
+        "father_name": "Mukesh Sharma",
+        "mother_name": "xyz",
+        "course": "B.Tech",
+        "city": "Harda"
+    }
+}
