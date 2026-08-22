@@ -1,0 +1,8 @@
+streamlit
+pymupdf
+sentence-transformers
+faiss-cpu
+plotly
+bcrypt
+ollama
+pandas
